@@ -1,0 +1,5 @@
+node_modules/
+qa/
+kit/demo/vendor/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,21 @@
+{
+  "name": "web-studio",
+  "version": "1.0.0",
+  "description": "U Scale's method for world-class, motion-rich websites that read as hand-made: study, concept, design system, section craft, motion and 3D, phone-first at every screen size, human copy, SEO launch, and a QA gate with working tools.",
+  "author": {
+    "name": "U Scale",
+    "url": "https://uscale.in"
+  },
+  "homepage": "https://uscale.in",
+  "license": "MIT",
+  "keywords": ["web design", "landing page", "motion", "gsap", "three.js", "qa", "accessibility", "seo", "copywriting", "design system"],
+  "commands": [
+    "./commands/new-site.md",
+    "./commands/site-gate.md",
+    "./commands/human-check.md",
+    "./commands/feedback-round.md"
+  ],
+  "agents": [
+    "./agents/design-critic.md"
+  ]
+}

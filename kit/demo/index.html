@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Motion kit demo</title>
+<link rel="stylesheet" href="../tokens.css">
+<style>
+  header { position: fixed; inset: 0 0 auto; height: var(--header-h); display: flex; align-items: center; padding-inline: var(--gutter); transition: transform .4s var(--ease-out), background .3s; z-index: 10; }
+  header.is-solid { background: var(--c-page); } header.is-hidden { transform: translateY(-100%); }
+  .stack article { background: var(--c-page-2); border-radius: var(--r-ui); padding: var(--s-7); min-height: 50vh; margin-bottom: var(--s-6); }
+  hr { border: 0; height: 1px; background: var(--c-accent); }
+</style>
+</head>
+<body>
+<header data-m="header"><strong>Studio</strong></header>
+<main>
+  <section class="section container hero"><h1 data-m="lines">Every building starts as a line, then becomes a place</h1></section>
+  <section class="section container"><hr data-m="hairline"><h2 data-m="lines">Lines in masks, reverted once they land</h2>
+    <p>Years of practice: <span class="t-num" data-m="count" data-to="18" data-suffix="+">18+</span></p>
+    <figure class="media r-3x2" data-m="unveil" style="max-width:600px"><img alt="" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800'><rect width='1200' height='800' fill='%23a48064'/></svg>"></figure>
+    <ul data-m="rise"><li>One</li><li>Two</li><li>Three</li></ul>
+  </section>
+  <section class="section container" data-bg="#12302c" data-fg="#f4f2ee"><h2 data-m="lines">A dark section</h2>
+    <div class="stack" data-m="stack"><article>Card one</article><article>Card two</article><article>Card three</article></div>
+  </section>
+  <section class="section container" data-bg="#f4f2ee" data-fg="#141a19"><h2>The end</h2><div style="height:60vh"></div></section>
+</main>
+<!-- vendor/: copy gsap.min.js, ScrollTrigger.min.js, SplitText.min.js (gsap/dist) and lenis.min.js (lenis/dist) here -->
+<script src="vendor/gsap.min.js"></script><script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script><script src="vendor/lenis.min.js"></script>
+<script type="module">
+  import { initMotion } from '../motion.js';
+  window.__kit = initMotion({ gsap, ScrollTrigger, SplitText, Lenis });
+</script>
+</body>
+</html>

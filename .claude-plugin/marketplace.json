@@ -1,0 +1,17 @@
+{
+  "name": "uscale",
+  "owner": {
+    "name": "U Scale",
+    "url": "https://uscale.in"
+  },
+  "plugins": [
+    {
+      "name": "web-studio",
+      "source": "./",
+      "description": "World-class, motion-rich websites that read as hand-made, with a QA gate that proves it.",
+      "version": "1.0.0",
+      "author": { "name": "U Scale", "url": "https://uscale.in" },
+      "license": "MIT"
+    }
+  ]
+}
